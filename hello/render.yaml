@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: eclipse-shop
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: CASHTAG
+        value: jccyk
+      - key: ADMIN_PASSWORD
+        value: admin123
+      - key: DISCORD_USER1
+        value: fartpoopy222
+      - key: DISCORD_USER2
+        value: noble_badger_76999
+      - key: DISCORD_WEBHOOK
+        sync: false
