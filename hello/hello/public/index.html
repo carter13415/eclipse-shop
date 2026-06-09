@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eclipse SMP Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>✨ Eclipse SMP Store 🌙</h1>
+      <p class="subtitle">Ranks, perks, crate keys & economy boosts</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome-banner">
+      <p>💜 Welcome to Eclipse SMP Store</p>
+      <p class="tagline">"Rise through the dark. Build your empire under Eclipse."</p>
+      <div class="perks-row">
+        <span>⚡ AFK rewards boosted by rank</span>
+        <span>💰 Balanced economy</span>
+        <span>🎉 Seasonal events + crate drops</span>
+      </div>
+    </section>
+
+    <section id="products-section">
+      <h2>Shop</h2>
+      <div id="category-filters"></div>
+      <div id="products-grid" class="products-grid"></div>
+    </section>
+
+    <section id="order-section" class="hidden">
+      <h2>Place Order</h2>
+      <div id="order-product-info" class="order-product-info"></div>
+      <form id="order-form">
+        <input type="hidden" id="product-id">
+        <label>
+          Your Name
+          <input type="text" id="customer-name" required placeholder="John">
+        </label>
+        <label>
+          Minecraft Username
+          <input type="text" id="minecraft-username" required placeholder="Steve">
+        </label>
+        <label>
+          Note (optional)
+          <textarea id="order-note" placeholder="Any special requests..."></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="button" id="back-btn" class="btn btn-secondary">Back</button>
+          <button type="submit" class="btn btn-primary">Place Order</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="confirmation-section" class="hidden">
+      <h2>Order Placed!</h2>
+      <div class="confirmation-card">
+        <div class="order-id-box">
+          <span class="label">Order ID</span>
+          <span id="confirm-order-id" class="value"></span>
+        </div>
+        <p class="payment-instructions">
+          Send <strong>$<span id="confirm-amount"></span></strong> via CashApp to
+          <strong>$<span id="confirm-cashtag"></span></strong>
+        </p>
+        <p class="payment-note">Include your <strong>Order ID</strong> in the payment note so we can verify it.</p>
+        <div class="discord-info">
+          <p>📨 Then DM your payment proof on Discord to:</p>
+          <p id="confirm-discord-users" class="discord-tags"></p>
+        </div>
+        <button id="new-order-btn" class="btn btn-primary">New Order</button>
+        <button id="check-status-btn" class="btn btn-secondary">Check Status</button>
+      </div>
+    </section>
+
+    <section id="status-section" class="hidden">
+      <h2>Check Order Status</h2>
+      <form id="status-form">
+        <label>
+          Order ID
+          <input type="text" id="status-order-id" required placeholder="e.g. A1B2C3D4">
+        </label>
+        <button type="submit" class="btn btn-primary">Check</button>
+        <button type="button" id="status-back-btn" class="btn btn-secondary">Back</button>
+      </form>
+      <div id="status-result" class="hidden"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>🌙 "Rise through the dark. Build your empire under Eclipse."</p>
+      <p class="footer-small">Not affiliated with Mojang AB &middot; Eclipse SMP</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
